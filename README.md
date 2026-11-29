@@ -8,7 +8,7 @@
 
 ## 📊 GitHub Stats
 
-![Contributions](https://img.shields.io/badge/Contributions-1450?style=flat-square)
+![Contributions](https://img.shields.io/badge/Contributions-1481?style=flat-square)
 ![Repos](https://img.shields.io/badge/Repos-223-2ea44f?style=flat-square)
 ![Stars](https://img.shields.io/badge/Stars-12-2ea44f?style=flat-square)
 ![Forks](https://img.shields.io/badge/Forks-1-2ea44f?style=flat-square)
@@ -22,7 +22,7 @@
 
 <!-- DAILY COMMITS START -->
 ![]
-![](https://raw.githubusercontent.com/Retsumdk/Retsumdk/main/images/heatmap.svg?v=1795908233)
+![](https://raw.githubusercontent.com/Retsumdk/Retsumdk/main/images/heatmap.svg?v=1795931250)
 <!-- DAILY COMMITS END -->
 
 
